@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS — سیستم‌عامل هوشمند مدیریت زندگی",
+  "description": "پلتفرم جامع و هوشمند مدیریت زندگی، برنامه‌ریزی، وظایف، تقویم شمسی، مطالعه، عادت‌ها و تحلیل عملکرد با دستیار هوش مصنوعی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
